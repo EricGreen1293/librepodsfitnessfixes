@@ -321,7 +321,7 @@ fun HeartRateScreen(
             val exerciseTypes = listOf(
                 ExerciseSessionRecord.EXERCISE_TYPE_RUNNING to stringResource(R.string.workout_running),
                 ExerciseSessionRecord.EXERCISE_TYPE_WALKING to stringResource(R.string.workout_walking),
-                ExerciseSessionRecord.EXERCISE_TYPE_CYCLING to stringResource(R.string.workout_cycling),
+                ExerciseSessionRecord.EXERCISE_TYPE_BIKING to stringResource(R.string.workout_cycling),
                 ExerciseSessionRecord.EXERCISE_TYPE_OTHER_WORKOUT to stringResource(R.string.workout_other),
             )
             val selectedExerciseType = remember {
